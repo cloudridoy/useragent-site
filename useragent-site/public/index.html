@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Agent Logger</title>
+</head>
+<body>
+  <h1>Your User-Agent is being logged</h1>
+  <p>Check server logs for details.</p>
+  <script>
+    fetch('/api/log', { method: 'POST' });
+  </script>
+</body>
+</html>
